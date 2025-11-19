@@ -15,5 +15,6 @@ public class Main {
         }
         Program program = new Program();
         program.doProgram(user);
+        System.out.println("Второй коммит");
     }
 }
