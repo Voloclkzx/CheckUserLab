@@ -35,4 +35,7 @@ public class User {
 //      Заполнить и вернуть всех пользователей (3-4)
         return userList;
     }
+    public void setUserName(String userName) {
+        this.userName = userName;
+    }
 }
