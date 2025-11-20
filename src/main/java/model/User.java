@@ -35,4 +35,14 @@ public class User {
 //      Заполнить и вернуть всех пользователей (3-4)
         return userList;
     }
+
+    public void setName(String name) {
+        this.name = name.toUpperCase();
+    }
+    public void setPassword(String password) {
+        this.password = password;
+    }
+    public void setRole(String role) {
+        this.role = role;
+    }
 }
